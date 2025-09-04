@@ -1,20 +1,20 @@
 # house-price-prediction-ml
 A machine learning pipeline for house price prediction using Scikit-Learn. Handles data cleaning, feature engineering, and model tuning with RandomForest. [Work in Progress]
 
-#House Price Prediction Model
+# House Price Prediction Model
 A machine learning project built with Scikit-Learn to predict house sale prices. This project demonstrates a full backend workflow for a regression problem, including data exploration, preprocessing, feature engineering, model training with hyperparameter tuning, and model evaluation.
 
 Note: This is a work-in-progress project primarily designed for learning and experimentation. The code is functional but can be improved and extended.
 
-##Project Overview
+## Project Overview
 This script takes training and testing datasets (in CSV or Excel format), processes them, trains a RandomForestRegressor model, and outputs performance metrics. It handles common data challenges like missing values and categorical variables.
 
-##Features
+## Features
 Data Loading: Supports both .csv (with ';' separator) and .xlsx files.
 
 Exploratory Data Analysis (EDA): Includes automatic generation of distribution plots and a correlation heatmap.
 
-##Data Preprocessing:
+## Data Preprocessing:
 
 Handles missing values using mean imputation.
 
@@ -30,12 +30,12 @@ Model Evaluation: Reports key regression metrics: Mean Squared Error (MSE), Mean
 
 Model Persistence: Saves the trained best model to a model.pkl file for future use.
 
-##Tech Stack
+## Tech Stack
 Language: Python 3
 
-##Libraries: Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn, Pickle
+## Libraries: Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn, Pickle
 
-##Usage
+## Usage
 Prepare your data: Ensure your training data has a target column named 'SalePrice'.
 
 Run the script: Execute the Python file in your terminal or IDE.
@@ -66,7 +66,7 @@ Tune hyperparameters with GridSearch.
 
 Evaluate the best model and save it.
 
-##Possible Improvements & Future Work
+## Possible Improvements & Future Work
 This project is a solid foundation. Here are ways it could be extended:
 
 More Robust Preprocessing: Implement more sophisticated handling of missing values and outliers.
