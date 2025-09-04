@@ -47,6 +47,17 @@ Veuillez entrer le chemin du fichier de formation (Excel ou CSV) : /path/to/trai
 Veuillez entrer le chemin du fichier de test (Excel ou CSV) : /path/to/test/data.csv
 Review output: The script will print metrics and save the best model as model.pkl.
 
+## Dataset
+This model is designed to work with the House Prices: Advanced Regression Techniques dataset from Kaggle.
+
+To run this code:
+
+Download the dataset from the link above (you will need a free Kaggle account).
+
+Place the files (train.csv and test.csv) in a folder on your computer.
+
+When you run the script, provide the full path to these files when prompted.
+
 Code Structure (Brief)
 The main script follows a linear ML pipeline:
 
